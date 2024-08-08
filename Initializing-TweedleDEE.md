@@ -15,4 +15,5 @@ The first argument is string that allows you to select which catalog to use (tes
 There is a template config.yaml file located in the config directory (for more information on how to setup the config.yaml file, look at the [FermiPy documentation](https://media.readthedocs.org/pdf/fermipy/latest/fermipy.pdf)). This file is used to set the parameters for FermiPy's runGTAnalysis() function. Once you have your sky location's photon and spacecraft data downloaded in the proper directories, and you have set the parameters in the configure_input_files() function, you can run the command: `python3 tweedleDEE.py`in the terminal. This will download the selected files into the proper directories. It also combines the names of the photon files into an events.txt file to be used by runGTAnalysis(). If you are using the defaultsYEAR.yaml, it will also create copies of the template config.yaml file (for each sky location/dwarf) with the proper parameters filled out (i.e. RA, DEC, evfile, scfile, and catalog).
 
 *Working on getting this to automatically download the file.
+
 Note: You will need to re-run configure_input_files() whenever you download new data.
