@@ -1,0 +1,3 @@
+TweedleDEE needs the Python programming language (Python 3.9.19 was used in testing) as well as the [AstroPy](), [FermiPy](https://github.com/fermiPy/fermiPy), [NumPy](https://numpy.org/), and [SciPy](https://scipy.org/) libraries in order to run.
+
+It is recommended to first install miniconda () followed by [Fermipy](https://fermipy.readthedocs.io/en/latest/install.html, and using the conda installation. Once the environment has been setup, the user will need to run pip install requests (used to automatically pull the [source catalog]() if the user has not already downloaded it.)
