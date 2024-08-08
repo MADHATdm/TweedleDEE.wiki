@@ -4,7 +4,7 @@ It is recommended to first install [miniconda](https://docs.anaconda.com/minicon
 ```
 $ conda create --name fermipy -c conda-forge -c fermi python=3.9 "fermitools>=2.2.0" healpy gammapy
 $ conda activate fermipy
-$ pip install fermipy```
+$ pip install fermipy
 
 Note: This creates a virtual environment where you will need to use conda activate fermipy upon each new session. This virtual environment will contain all of the packages required to run TweedleDEE. 
 
