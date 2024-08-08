@@ -26,7 +26,31 @@ PMF Output
 
 NOBS Output
 ```
-Text goes here!
-
+# ############################################################
+# # MADHAT (Model-Agnostic Dark Halo Analysis Tool) Fermi NOBS
+# # Ref: Atwood et al. [Fermi-LAT] [arXiv:0902.1089]; P. Bruel et al. [Fermi-LAT] [arXiv:1810.11394]
+# #
+# # Column 1: ID# of the dwarf galaxy
+# # Column 2: current energy bin# (increases with energy of bin, with 8bpd energy bins)
+# # Column 3: number of observed photons, N_O_ij
+# # Column 4: exposure = average effective area (A_eff) multiplied by observation time (T_obs)
+# ###########################################################
+1	1	N_O_ij	A_eff
+1	2	N_O_ij	A_eff
+1	3	N_O_ij	A_eff
+1	4	N_O_ij	A_eff
+1	5	N_O_ij	A_eff
+1	6	N_O_ij	A_eff
+1	7	N_O_ij	A_eff
+1	8	N_O_ij	A_eff
+1	9	N_O_ij	A_eff
+1	10	N_O_ij	A_eff
+1	11	N_O_ij	A_eff
+1	12	N_O_ij	A_eff
+1	13	N_O_ij	A_eff
+1	14	N_O_ij	A_eff
+1	15	N_O_ij	A_eff
+1	16	N_O_ij	A_eff
+...
 ```
 
