@@ -5,4 +5,9 @@ TweedleDEE creates a Fermi background model generated from Fermi-LAT photon and 
 If you use TweedleDEE, please cite:
 
 
-Note: The current version of the code does not stack PMFs for multiple objects.
+# Suggested Order for the wiki:
+- [Installing TweedleDEE Dependencies]()
+- [Initializing TweedleDEE]()
+- [Fermi-LAT]()
+- [Running TweedleDEE]()
+- [Output Formatting]()
