@@ -17,3 +17,5 @@ There is a template config.yaml file located in the config directory. This file 
 python3 tweedleDEE.py
 
 in the terminal. This will download the selected files into the proper directories, as well as create copies of the template config.yaml files (for each sky location/dwarf) with the proper coordinates filled out in the directory of the location/dwarf.
+
+Note: You will need to re-run configure_input_files() whenever you download new data.
