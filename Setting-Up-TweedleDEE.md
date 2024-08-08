@@ -14,4 +14,4 @@ You should then run:
 
 $ pip install requests
 
-This is used in TweedleDEE to automatically pull the [source catalog](https://fermi.gsfc.nasa.gov/ssc/data/access/lat/14yr_catalog/) if the user has not already downloaded it, into the main() function of tweedleDEE.py.
+This is used in TweedleDEE to automatically pull the [source catalog](https://fermi.gsfc.nasa.gov/ssc/data/access/lat/14yr_catalog/) if the user has not already downloaded it, into the main directory where tweedleDEE.py is located.
