@@ -17,11 +17,3 @@ There is a template config.yaml file located in the config directory. This file 
 python3 tweedleDEE.py
 
 in the terminal. This will download the selected files into the proper directories, as well as create copies of the template config.yaml files (for each sky location/dwarf) with the proper coordinates filled out in the directory of the location/dwarf.
-
-You can then comment out the configure_input_files() line, and uncomment the sections used to create the background model and PMFs for the location(s) of interest.
-
-Note: Creating the background can take multiple hours to complete (If running for multiple locations, see the section on parallelization).
-Note: After the background has been created, the tweedleDEE will run the functions (update_exposures() and update_IDs()) which create files needed for the PMF to be created (these are the IDs.tsv and Exposures.tsv if using dwarfs. Otherwise it will automatically create an ID and Exposure for the location of interest). 
-
-### Running multiple locations in parallel:
-This section of the code is still underwork (for optimization), but you can uncomment the section in the code and select the number of cores that your computer will be using (max_workers=cpu_cores). 
