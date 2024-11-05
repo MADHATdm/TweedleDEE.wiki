@@ -11,8 +11,8 @@ To run tweedleDEE.py make sure the configure_input_files() line is commented, an
 
 Then run python3 tweedleDEE.py.
 
-Note: Creating the background can take multiple hours to complete (If running for multiple locations, see the section on parallelization).
-Note: After the background has been created, the tweedleDEE will run the functions (update_exposures() and update_IDs()) which create files needed for the PMF to be created (these are the IDs.tsv and Exposures.tsv if using dwarfs. Otherwise it will automatically create an ID and Exposure for the location of interest). 
+Note: Processing the Fermi data can take multiple hours to complete (If running for multiple locations, see the section on parallelization).
+Note: From the processed data, tweedleDEE will run the functions (update_exposures() and update_IDs()) which create files needed for the PMF to be created (these are the IDs.tsv and Exposures.tsv if using dwarfs. Otherwise it will automatically create an ID and Exposure for the location of interest). 
 
 ### Running multiple locations in parallel:
 This section of the code is still underwork (for optimization), but you can uncomment the section in the code and select the number of cores that your computer will be using (max_workers=cpu_cores). 
