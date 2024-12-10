@@ -1,4 +1,4 @@
-# Welcome to the TweedleDEE wiki!
+# Welcome to the TweedleDEE Wiki!
 
 **TweedleDEE is a Tool for Determining background Emission Empirically.**
 
