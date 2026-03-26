@@ -11,13 +11,15 @@ TweedleDEE produces a background PMF file for the ROI as well as a file containi
 
 ## Topics:
 
-[1. Installing TweedleDEE Dependencies](https://github.com/MADHATdm/TweedleDEE/wiki/Installing-TweedleDEE-Dependencies)
+[1. Installing TweedleDEE Dependencies](1.-Installing-TweedleDEE-Dependencies)
 
-[2. Fermi-LAT Data Queries](https://github.com/MADHATdm/TweedleDEE/wiki/Fermi%E2%80%90LAT-Data-Queries)
+[2. Fermi-LAT Data Queries](2.-Fermi‐LAT-Data-Queries)
 
-[3. Running TweedleDEE](https://github.com/MADHATdm/TweedleDEE/wiki/Running-TweedleDEE)
+[2.5. Configuration Setup](2.5-Configuration-Setup)
 
-[4. Output Formatting](https://github.com/MADHATdm/TweedleDEE/wiki/Output-Formatting)
+[3. Running TweedleDEE](3.-Running-TweedleDEE)
+
+[4. Output Formatting](4.-Output-Formatting)
 
 
 If you use TweedleDEE please cite: 
